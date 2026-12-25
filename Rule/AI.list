@@ -1,0 +1,5 @@
+# ======= AI ======= #
+# TOTAL: 1
+# SOURCE: https://raw.githubusercontent.com/vvveng/All-In-Hide/main/Rule/AI.list
+
+DOMAIN-WILDCARD,aniart-heroku*.herokuapp.com

@@ -1,0 +1,6 @@
+# ======= Deepseek ======= #
+# TOTAL: 2
+# SOURCE: https://raw.githubusercontent.com/vvveng/All-In-Hide/main/Rule/Deepseek.list
+
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,volces.com

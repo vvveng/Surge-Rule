@@ -1,0 +1,10 @@
+# ======= Alipay ======= #
+# TOTAL: 6
+# SOURCE: https://raw.githubusercontent.com/vvveng/All-In-Hide/main/Rule/Alipay.list
+
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipay.hk
+DOMAIN,gw.alipayobjects.com
+DOMAIN,imoney-cdn.2q10.com
+IP-CIDR,47.235.24.194/32,no-resolve
+IP-CIDR,203.209.0.1/16,no-resolve

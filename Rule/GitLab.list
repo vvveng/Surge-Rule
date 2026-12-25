@@ -1,0 +1,12 @@
+# ======= GitLab ======= #
+# TOTAL: 8
+# SOURCE: https://magicrule.pages.dev/data/_shared/artifacts/GitLab_rules_85af98d40e4931ac.list
+
+DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,gitlab-static.net
+DOMAIN-SUFFIX,gitlab.com
+DOMAIN-SUFFIX,gitlab.io
+DOMAIN-SUFFIX,gitlab.net
+DOMAIN-SUFFIX,gitter-static.net
+DOMAIN-SUFFIX,gitter.im

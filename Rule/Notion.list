@@ -1,0 +1,11 @@
+# ======= Notion ======= #
+# TOTAL: 7
+# SOURCE: https://magicrule.pages.dev/data/_shared/artifacts/Notion_rules_026dc08b31319b38.list
+
+DOMAIN-SUFFIX,notion-static.com
+DOMAIN-SUFFIX,notion-status.com
+DOMAIN-SUFFIX,notion.com
+DOMAIN-SUFFIX,notion.new
+DOMAIN-SUFFIX,notion.site
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,notionusercontent.com

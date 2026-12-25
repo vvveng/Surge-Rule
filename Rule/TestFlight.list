@@ -1,0 +1,6 @@
+# ======= TestFlight ======= #
+# TOTAL: 2
+# SOURCE: https://magicrule.pages.dev/data/_shared/artifacts/TestFlight_rules_4b00736d488539d8.list
+
+DOMAIN,testflight.apple.com
+DOMAIN-KEYWORD,testflight

@@ -1,0 +1,10 @@
+# ======= Media ======= #
+# TOTAL: 6
+# SOURCE: https://raw.githubusercontent.com/vvveng/All-In-Hide/main/Rule/Media.list
+
+DOMAIN-SUFFIX,imdb.com
+DOMAIN-SUFFIX,media-imdb.com
+DOMAIN-SUFFIX,tmdb.org
+DOMAIN-SUFFIX,trakt.tv
+DOMAIN-SUFFIX,themoviedb.org
+DOMAIN-SUFFIX,moviewebimages.com

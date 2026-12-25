@@ -1,0 +1,6 @@
+# ======= Muse ======= #
+# TOTAL: 2
+# SOURCE: https://raw.githubusercontent.com/vvveng/All-In-Hide/main/Rule/Muse.list
+
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai

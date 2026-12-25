@@ -1,0 +1,7 @@
+# ======= Claude ======= #
+# TOTAL: 3
+# SOURCE: https://raw.githubusercontent.com/vvveng/All-In-Hide/main/Rule/Claude.list
+
+DOMAIN,cdn.usefathom.com
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
